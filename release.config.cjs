@@ -9,8 +9,10 @@ module.exports = {
       '@semantic-release/npm',
       {
         npmPublish: true,
+        pkgRoot: '.',
       },
     ],
+    '@semantic-release/github',
     [
       '@semantic-release/git',
       {
